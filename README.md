@@ -10,7 +10,7 @@ Entry for the make.fun bounty [Wi-Fi Dies, One Sentence: The Funny Backup Plan](
 the backup plan for when the Wi-Fi dies to `entry.txt` in
 `$MAKEFUN_OUTPUT_DIR` (default `/output`):
 
-> When the Wi-Fi dies, I unplug the router, count to thirty like it owes me money, plug it back in, and if that fails, I go downstairs and introduce myself to my family again.
+> When the Wi-Fi dies, I unplug the router, count to thirty like it owes me money, plug it back in, and if that fails, I walk downstairs and reintroduce myself to my family.
 
 Run it with:
 
